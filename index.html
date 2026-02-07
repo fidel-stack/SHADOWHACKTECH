@@ -13,107 +13,173 @@
   connect-src 'self' https://formspree.io;
   form-action 'self' https://formspree.io;
 ">
-
-
-    <link href="./styles.css" rel="stylesheet" />
+    <title>ShadowHackTech - Crafting Digital Futures</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <title>ShadowHack Tech</title>
+    <link href="styles.css" rel="stylesheet">
+    <link href="favicon.png" rel="icon">
 </head>
 
 <body>
-    <header class="site-header">
-        <nav class="nav container">
-            <img src="shadowLogo.png" alt="ShadowHack logo" class="logo">
 
-            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+    <div class="container">
 
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#services">Services</a>
-                <a href="#about">About</a>
-                <a href="#contact" class="nav-cta">Contact</a>
+        <section class="hero" id="home">
+            <div class="logo-box">
+                <img src="favicon.png" alt="logo-image" class="logo">
             </div>
-        </nav>
+            <h1>ShadowHackTech</h1>
+            <span class="tagline mono-font">— Crafting Digital Futures —</span>
 
-    </header>
-    <main>
-        <div id="home" class="hero container">
-            <h1>Build a Digital Presence That Actually Works</h1>
-            <h2>Web Design, Posters and visual content build to look good and do something useful</h2>
-            <p>We design websites and digital content that help brands stand out, connect with audiences, and grow
-                online. Clean design. Clear messaging. Real results.</p>
-            <br>
-            <a href="#contact" class="primary-btn">Start a project</a>
-            <br>
-            <section id="services" class="services container">
-                <h2>What We Do</h2>
+            <div style="margin-top: 30px;">
+                <h2 class="hero-desc">WE BUILD. WE DESIGN. WE DELIVER.</h2>
+                <p class="hero-sub">We specialise in building stunning webpages and delivering high-quality graphics &
+                    design that elevate your brand. From concept to creation — we make it happen.</p>
+            </div>
+        </section>
 
-                <div class="services-grid">
-                    <div class="flip-card" tabindex="0">
-                        <div class="flip-inner">
-                            <div class="flip-front">
-                                <h3>Web Design & Development</h3>
-                                <p>Fast, responsive websites</p>
-                            </div>
-                            <div class="flip-back">
-                                <p>
-                                    Custom-built websites focused on performance, clarity,
-                                    and converting visitors into customers.
-                                </p>
-                            </div>
+        <section class="services" id="services">
+            <div class="service-card">
+                <div class="service-header">
+                    <div class="icon-circle">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="service-title mono-font">WEB DEVELOPMENT</h3>
+                </div>
+                <ul class="service-list">
+                    <li>Custom webpage design & development</li>
+                    <li>Responsive & mobile-friendly layouts</li>
+                    <li>Landing pages & business websites</li>
+                    <li>E-commerce & portfolio sites</li>
+                    <li>Fast, secure & SEO-optimised</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-header">
+                    <div class="icon-circle purple-border">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3 class="service-title mono-font text-purple-header">GRAPHICS & DESIGN</h3>
+                </div>
+                <ul class="service-list purple-list">
+                    <li>Logo design & brand identity</li>
+                    <li>Social media graphics & posts</li>
+                    <li>Marketing & promotional materials</li>
+                    <li>Flyers, posters & print design</li>
+                    <li>Packaging & visual branding</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="portfolio" id="work">
+            <div class="section-header">
+                <span class="section-label">▶ Our Work</span>
+                <h2 class="section-title">Portfolio Highlights</h2>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="mockup-browser">
+                        <div class="mockup-dots">
+                            <div class="mockup-dot"></div>
+                            <div class="mockup-dot"></div>
+                            <div class="mockup-dot"></div>
+                        </div>
+                        <div class="mockup-bar"></div>
+                        <div class="mockup-content">
+                            <div class="mockup-box" style="width: 100%;"></div>
+                        </div>
+                        <div class="mockup-content">
+                            <div class="mockup-box" style="width: 30%;"></div>
+                            <div class="mockup-box" style="width: 60%;"></div>
                         </div>
                     </div>
-
-                    <div class="flip-card" tabindex="0">
-                        <div class="flip-inner">
-                            <div class="flip-front">
-                                <h3>Digital Content Creation</h3>
-                                <p>Visuals that connect</p>
-                            </div>
-                            <div class="flip-back">
-                                <p>
-                                    Branded content designed to engage your audience
-                                    across web and social platforms.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="flip-card" tabindex="0">
-                        <div class="flip-inner">
-                            <div class="flip-front">
-                                <h3>Branding & Visual Identity</h3>
-                                <p>Recognizable, consistent brands</p>
-                            </div>
-                            <div class="flip-back">
-                                <p>
-                                    Logos, color systems, and design language that make
-                                    your brand memorable and trustworthy.
-                                </p>
-                            </div>
-                        </div>
+                    <div>
+                        <div class="card-label">Business Website</div>
+                        <div class="card-sub">Webpage Development</div>
                     </div>
                 </div>
-            </section>
 
-            <div id="about" class="about container">
-                <h1>About us</h1>
-                <h2>Creative Minds. Strategic Thinking.</h2>
-                <p>We’re a digital service studio helping businesses build a strong online presence through thoughtful
-                    web design and engaging digital content.</p>
-                <p>Our approach is simple: understand your goals, design with intention, and create content that
-                    converts visitors into customers. Whether you’re starting fresh or leveling up, we’re here to help
-                    you show up confidently online.</p>
+                <div class="portfolio-card card-center">
+                    <div class="section-label" style="position: absolute; top: 10px; width: 100%; text-align: center;">
+                        BRAND IDENTITY</div>
+                    <div class="brand-hexagon">
+                        <i class="fa-solid fa-cube" style="color: #fff;"></i>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <h4 style="margin-bottom: 5px;">BRANDNAME</h4>
+                        <div style="font-size: 0.6rem; color: #666; display: flex; justify-content: center; gap: 5px;">
+                            <div style="width: 15px; height: 15px; background: #7b2cbf;"></div>
+                            <div style="width: 15px; height: 15px; background: #00e5ff;"></div>
+                            <div style="width: 15px; height: 15px; background: #fff;"></div>
+                        </div>
+                    </div>
+                    <div style="text-align: left;">
+                        <div class="card-label">Brand Identity</div>
+                        <div class="card-sub">Logo & Colour System</div>
+                    </div>
+                </div>
 
+                <div class="portfolio-card card-center">
+                    <div class="social-circle"></div>
+                    <div class="social-circle" style="top: 40px; left: 25%; transform: scale(0.6); opacity: 0.3;"></div>
+                    <div class="social-circle" style="top: 40px; left: 75%; transform: scale(0.6); opacity: 0.3;"></div>
+
+                    <div style="margin-top: 80px; text-align: left;">
+                        <div class="card-label">Social Media Graphics</div>
+                        <div class="card-sub">Marketing Materials</div>
+                    </div>
+                </div>
             </div>
-            <div id="contact" class="contact container">
-                <h1>Ready to Elevate Your Brand?</h1>
+        </section>
 
-                <p class="contact-subtext">Tell us about your project and we’ll get back to you shortly.</p>
+        <section class="stats">
+            <div class="stats-row">
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support Available</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">48h</div>
+                    <div class="stat-label">Avg. Turnaround</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="tech-stack">
+            <div class="tech-pill">HTML 5</div>
+            <div class="tech-pill">CSS 3</div>
+            <div class="tech-pill">React</div>
+            <div class="tech-pill">Node.js</div>
+            <div class="tech-pill">Next.js</div>
+            <div class="tech-pill">WordPress</div>
+            <div class="tech-pill">Figma</div>
+            <div class="tech-pill">Adobe Illustrator</div>
+            <div class="tech-pill">Photoshop</div>
+            <div class="tech-pill">Canva</div>
+            <div class="tech-pill">MongoDB</div>
+            <div class="tech-pill">Firebase</div>
+        </div>
+
+        <section class="cta" id="contact">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <h3>Ready to start your project?</h3>
+                    <p style="color: #ccc;">Let's bring your idea to life — beautifully.</p>
+                </div>
                 <form id="contact-form" method="post" action="https://formspree.io/f/xeorodbg">
                     <input type="text" name="company" tabindex="-1" autocomplete="off" hidden>
 
@@ -133,18 +199,23 @@
                 </div>
 
             </div>
-    </main>
-    <footer class="footer">
-        <div class="social-icons">
-            <a href="https://wa.me/+254758643068" target="_blank" aria-label="WhatsApp" title="WhatsApp us"><i
-                    class="fab fa-whatsapp"></i></a>
-            <a href="mailto:shadowhacktech@gmail.com?subject=Contact%20from%20Website" title="Email us"
-                aria-label="Send email">
-                <i class="fa fa-envelope" aria-hidden="true"></i></a>
+        </section>
 
-        </div>
-        <p>&copy; 2026 ShadowHack. All rights reserved.</p>
-    </footer>
+        <footer class="footer">
+            <div class="footer-info">
+                <div><i class="fa-regular fa-envelope"></i> shadowhacktech@gmail.com</div>
+                <div><i class="fa-solid fa-phone"></i> 0758643068</div>
+                <div><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</div>
+            </div>
+
+            <div class="copyright">
+                — SHADOWHACKTECH — <br>
+                <div style="margin-top: 10px; font-size: 0.7rem; color: #666;">
+                    © 2026 SHADOWHACKTECH <span>|</span> ALL RIGHTS RESERVED <span>|</span> ENGINEERED WITH PRECISION
+                </div>
+            </div>
+        </footer>
+    </div>
     <script src="script.js"></script>
 </body>
 
